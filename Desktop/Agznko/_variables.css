@@ -1,0 +1,18 @@
+:root {
+    /* Main Colors */
+    --clr-primary: #007bff; /* General primary color, may need adjustment based on site images */
+    --clr-secondary: #000;
+    --clr-accent: #020202; /* Used for dark backgrounds, main text */
+    --clr-light: #fff;
+    --clr-gray: #f5f5f5;
+
+    /* Theme-specific Colors */
+    --clr-theme-dark: #070707; /* Dark background for header, footer, etc. */
+    --clr-theme-main: #3C64F1; /* The vibrant blue/indigo color seen in highlights/buttons */
+    --clr-text-light: #b0b0b0; /* Light text on dark backgrounds */
+
+    /* Typography */
+    --ff-primary: 'Arial', sans-serif; /* Placeholder */
+    --fw-medium: 500;
+    --fw-bold: 700;
+}
